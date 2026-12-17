@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Portfolio - Graphic Design</title>
+    <link rel="icon" type="image/png" href="images/Logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="graphic-design.css" />
+    <link rel="stylesheet" href="mobile-overrides.css" />
+    <script src="https://kit.fontawesome.com/48a82312d2.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+<div class="navigation-bar">
+    <div id="home">
+        <div class="container">
+            
+            <nav>
+                <img src="images/Logo.png" class="logo">
+                <ul id="sidemenu">
+                    <li><a class="navigation" onclick="window.location.href='home-page.html'">Home</a></li>
+                    <li><a class="navigation" onclick="window.location.href='home-page.html#about-me'">About Me</a></li>
+                    <li><a class="navigation" onclick="window.location.href='home-page.html#my-portfolio'">My Portfolio</a></li>
+                    <li><a class="navigation" onclick="window.location.href='#contact'">Contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+            </nav>
+            
+        </div>
+    </div>
+</div>
+
+<div class="portfolio">
+    <div class="swiper">
+        <div class="page-header">
+            <h2 class="page-title">Graphic Design</h2>
+            <p class="page-description">When I can't put ideas on paper, Photshop and other image processing tools help me achieve that goal.</p>
+        </div>
+        
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+                <div class="card" data-images="images/PubMats/Seminar_Workshop_Programme_Facebook_Post_20260128_070328_0000.webp,images/PubMats/Find Help for Mental Health_ Call or Text a Counselor (B&Y).png,images/PubMats/Women's Month - Weekly Feature.png,images/PubMats/ADVIENTO.png,images/PubMats/1.png,images/PubMats/2.png,images/PubMats/3.png,images/PubMats/CAMPUS CARAVAN 2026.png,images/Jerseys/received_815530067792373.webp,images/Jerseys/received_1171288971729667.webp,images/Jerseys/received_1501030874374406.webp">
+                    <img src="images/PubMats/Seminar_Workshop_Programme_Facebook_Post_20260128_070328_0000.webp" alt="" class="card-image">
+                    <h2 class="project-title">Publication Materials</h2>
+                    <p class="project-description">A compilation of various promotional and informational materials created for different events and campaigns.</p>
+                </div>    
+            </div>
+
+            <div class="swiper-slide">
+                <div class="card" data-images="images/Magazine Cover.jpg,images/Sony.jpg,images/LA2A.jpg,images/LA2B.jpg,images/LA2C.jpg,images/XIAN CRUZ.jpg,images/Red.jpg,images/Purple.jpg,images/Cyan.jpg,images/Yellow.jpg,images/Collage.jpg,images/p a n d a.jpg,images/p a n d a (comparison).jpg,images/MyGiftForJean.png,images/quack_comparison.png">
+                    <img src="images/Magazine Cover.jpg" class="card-image">
+                    <h2 class="project-title">Adobe Photoshop Edits</h2>
+                    <p class="project-description">A collection of my best edits using Adobe Photoshop. Some of these were made for educational purposes and others for personal projects.</p>
+                </div>    
+            </div>
+
+            <div class="swiper-slide">
+                <div class="card" data-images="images/1.png,images/2.png,images/3.png,images/4.png,images/5.png,images/6.png,images/7.png,images/8.png,images/9.png">
+                    <img src="images/3.png" alt="" class="card-image">
+                    <h2 class="project-title">Monchrome Templates - Adobe Lightroom Activity</h2>
+                    <p class="project-description">Experimenting with monochrome templates in Adobe Lightroom.</p>
+                </div>    
+            </div>
+
+            <div class="swiper-slide">
+                <div class="card">
+                    <img src="images/Adobe Illustrator Doodle Art.jpg" class="card-image">
+                    <h2 class="project-title">Digital Doodle Art - Adobe Illustrator Activity</h2>
+                    <p class="project-description">My very first digital drawing made with Adobe Illustrator.</p>
+                </div>    
+            </div>
+
+            <div class="swiper-slide">
+                <div class="card" data-images="images/Tarpaulin.png,images/Brochure 1.png,images/Brochure 2.png">
+                    <img src="images/Brochure 1.png" alt="">
+                    <h2 class="project-title">Masamirey Bayou - Promotional Materials</h2>
+                    <p class="project-description">The culmination of various multimedia tools to create advertising materials for our campus multimedia festival.</p>
+                </div>    
+            </div>
+
+
+            <div class="swiper-slide">
+                <div class="card" data-images="images/Canva Poster.png,images/STRWBY.png,images/Geometric Poster.png,images/Comic Art.png">
+                    <img src="images/Canva Poster.png" alt="" class="card-image">
+                    <h2 class="project-title">Canva Posters</h2>
+                    <p class="project-description">Some posters that I made using Canva.</p>
+                </div>    
+            </div>
+
+        </div>
+
+        <!-- Navigation arrows -->
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+
+        <!-- Pagination bullets -->
+        <div class="swiper-pagination"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        const swiper = new Swiper('.swiper', {
+        loop: true,
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        },
+        slidesPerView: 1,
+        spaceBetween: 1,
+        
+        pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+        },
+        });
+    </script>
+</div>
+
+<div class="contact-page">
+
+    <!--- Contact Page --->
+
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-envelope"></i>peraltagrant@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i>0967-286-3525</p>
+                    <br>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/peraltagrantfb"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/dvd_884?utm_source=qr&igsh=c3RkdTJuZGF0Zmgx"><i class="fab fa-instagram"></i></a>
+                        <a href="https://open.spotify.com/user/zinfhla45meo72tmy1mfb49xd?si=e2e69d27ae974982"><i class="fab fa-spotify"></i></a>
+                        <a href=""><i class="fab fa-twitter-square"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-right">
+                    <form>
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea rows="6" placeholder="Your Message" required></textarea>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Published by: <b>David Peralta (2026)</b></p>
+        </div>
+    </div>
+</div>
+    <script>
+        var sidemenu = document.getElementById("sidemenu");
+
+        function openmenu() {
+            sidemenu.style.right = "0";
+        }
+
+        function closemenu() {
+            sidemenu.style.right = "-100%";
+        }
+    </script>
+
+    <script>
+    // Single image flash on image click — only for cards WITHOUT multiple images
+    document.querySelectorAll('.card img').forEach(img => {
+        img.addEventListener('click', (e) => {
+        const parentCard = img.closest('.card');
+        if (parentCard && parentCard.hasAttribute('data-images')) {
+            // Skip single-image flash if multiple images exist for this card
+            return;
+        }
+
+        const flashDiv = document.createElement('div');
+        flashDiv.classList.add('fullscreen-flash');
+
+        const flashImg = document.createElement('img');
+        flashImg.src = img.src;
+        flashDiv.appendChild(flashImg);
+        document.body.appendChild(flashDiv);
+
+        requestAnimationFrame(() => {
+            flashDiv.classList.add('show');
+        });
+
+        flashDiv.addEventListener('click', () => {
+            flashDiv.classList.remove('show');
+            flashDiv.classList.add('hide');
+            setTimeout(() => flashDiv.remove(), 300);
+        });
+
+        e.stopPropagation(); // Prevent event bubbling
+        });
+    });
+
+    // Multiple images flash on card click — only for cards WITH multiple images
+    document.querySelectorAll('.card').forEach(card => {
+        card.addEventListener('click', (e) => {
+        if (!card.hasAttribute('data-images')) {
+            // Only run for cards with multiple images
+            return;
+        }
+        e.stopPropagation(); // Prevent triggering other click handlers
+        
+        const imageUrls = card.getAttribute('data-images').split(',');
+
+        const modal = document.createElement('div');
+        modal.classList.add('fullscreen-flash');
+
+        imageUrls.forEach(url => {
+            const img = document.createElement('img');
+            img.src = url.trim();
+            modal.appendChild(img);
+        });
+
+        modal.addEventListener('click', () => {
+            modal.classList.remove('show');
+            modal.classList.add('hide');
+            setTimeout(() => modal.remove(), 300);
+        });
+
+        document.body.appendChild(modal);
+        requestAnimationFrame(() => modal.classList.add('show'));
+        });
+    });
+    </script>
+
+</body>
+</html>

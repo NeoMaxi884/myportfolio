@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Portfolio - My Photo Gallery</title>
+    <link rel="icon" type="image/png" href="images/Logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="my-photo-gallery.css" />
+    <link rel="stylesheet" href="mobile-overrides.css" />
+    <script src="https://kit.fontawesome.com/48a82312d2.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+<div class="navigation-bar">
+    <div id="home">
+        <div class="container">
+            
+            <nav>
+                <img src="images/Logo.png" class="logo">
+                <ul id="sidemenu">
+                    <li><a class="navigation" onclick="window.location.href='home-page.html'">Home</a></li>
+                    <li><a class="navigation" onclick="window.location.href='home-page.html#about-me'">About Me</a></li>
+                    <li><a class="navigation" onclick="window.location.href='home-page.html#my-portfolio'">My Portfolio</a></li>
+                    <li><a class="navigation" onclick="window.location.href='#contact'">Contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+            </nav>
+            
+        </div>
+    </div>
+</div>
+
+<div class="portfolio">
+    <div class="swiper">
+        <div class="page-header">
+            <h2 class="page-title">My Photo Gallery</h2>
+            <p class="page-description">Moments of stillness and structure from places I’ve seen. From quiet landscapes, nature stills, to towering buildings—each photo tells a story.</p>
+        </div>
+        
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <div class="card" data-images="images/Building (1).jfif,images/Building (2).jfif,images/Building (3).jfif,images/Building (4).jfif,images/Building (5).jfif,images/Building (6).jpg,images/Building (7).jpg">
+                    <img src="images/Building (4).jfif" alt="" class="card-image">
+                    <h2 class="project-title">Infrastructure Shots</h2>
+                    <p class="project-description">There’s something about tall buildings that fascinates me—an obsession I can’t quite explain. Maybe it’s their height, their design, or just the way they stand against the sky.</p>
+                </div>    
+            </div>
+            
+            <div class="swiper-slide">
+                <div class="card" data-images="images/Landscapes (1).jpg,images/Landscapes (2).jfif,images/Landscapes (3).jfif,images/Landscapes (4).jfif,images/Landscapes (5).jpg,images/Landscapes (6).jpg,images/Nature Shots (1).jpg,images/Nature Shots (2).jfif,images/Nature Shots (2).jpg,images/Nature Shots (3).jpg,images/Nature Shots (4).jpg,images/Nature Shots (5).jfif">
+                    <img src="images/Landscapes (2).jfif" alt="" class="card-image">
+                    <h2 class="project-title">Landscapes</h2>
+                    <p class="project-description">Vast, open spaces have a way of making me feel grounded. Through landscapes, I try to capture the quiet power of nature’s scale and beauty.</p>
+                </div>    
+            </div>
+
+            <div class="swiper-slide">
+                <div class="card" data-images="images/Sceneries (1).jfif,images/Sceneries (2).jfif,images/Sceneries (3).jfif,images/Sceneries (4).JPG,images/Sceneries (5).jfif,images/Sceneries (6).jfif,images/Sceneries (7).jpeg,images/Sceneries (8).jpeg,images/Sceneries (9).jfif,images/Sceneries (10).jfif">
+                    <img src="images/Sceneries (3).jfif" alt="" class="card-image">
+                    <h2 class="project-title">Sceneries</h2>
+                    <p class="project-description">From everyday sights to unexpected views, sceneries let me freeze moments that feel fleeting—like a glimpse into the world’s softer side.</p>
+                </div>    
+            </div>
+
+            <div class="swiper-slide">
+                <div class="card" data-images="images/Plant A.jpg,images/Plant B.jpg,images/Plant C.jpg,images/Plant 1.jpg,images/Plant 2.jpg,images/Plant 3.jpg,images/Plant 4.jpg,images/Plant 5.jpg,images/Plant 6.jpg,images/Plant 7.jpg">
+                    <img src="images/Plant C.jpg" alt="" class="card-image">
+                    <h2 class="project-title">Plant Stills and Nature Shots</h2>
+                    <p class="project-description">In the quiet details of leaves and petals, I find a kind of calm. Plant stills remind me to slow down and appreciate the little things.</p>
+                </div>    
+            </div>
+        </div>
+
+        <!-- Navigation arrows -->
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+
+        <!-- Pagination bullets -->
+        <div class="swiper-pagination"></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        const swiper = new Swiper('.swiper', {
+        loop: true,
+        navigation: {
+            nextEl: '.swiper-button-next',
+            prevEl: '.swiper-button-prev',
+        },
+        slidesPerView: 1,
+        spaceBetween: 1,
+        
+        pagination: {
+            el: '.swiper-pagination',
+            clickable: true,
+        },
+        });
+    </script>
+</div>
+
+<div class="contact-page">
+
+    <!--- Contact Page --->
+
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-envelope"></i>peraltagrant@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i>0967-286-3525</p>
+                    <br>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/peraltagrantfb"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/dvd_884?utm_source=qr&igsh=c3RkdTJuZGF0Zmgx"><i class="fab fa-instagram"></i></a>
+                        <a href="https://open.spotify.com/user/zinfhla45meo72tmy1mfb49xd?si=e2e69d27ae974982"><i class="fab fa-spotify"></i></a>
+                        <a href=""><i class="fab fa-twitter-square"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-right">
+                    <form>
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea rows="6" placeholder="Your Message" required></textarea>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Published by: <b>David Peralta (2026)</b></p>
+        </div>
+    </div>
+</div>
+    <script>
+        var sidemenu = document.getElementById("sidemenu");
+
+        function openmenu() {
+            sidemenu.style.right = "0";
+        }
+
+        function closemenu() {
+            sidemenu.style.right = "-100%";
+        }
+    </script>
+
+    <script>
+    // Single image flash on image click — only for cards WITHOUT multiple images
+    document.querySelectorAll('.card img').forEach(img => {
+        img.addEventListener('click', (e) => {
+        const parentCard = img.closest('.card');
+        if (parentCard && parentCard.hasAttribute('data-images')) {
+            // Skip single-image flash if multiple images exist for this card
+            return;
+        }
+
+        const flashDiv = document.createElement('div');
+        flashDiv.classList.add('fullscreen-flash');
+
+        const flashImg = document.createElement('img');
+        flashImg.src = img.src;
+        flashDiv.appendChild(flashImg);
+        document.body.appendChild(flashDiv);
+
+        requestAnimationFrame(() => {
+            flashDiv.classList.add('show');
+        });
+
+        flashDiv.addEventListener('click', () => {
+            flashDiv.classList.remove('show');
+            flashDiv.classList.add('hide');
+            setTimeout(() => flashDiv.remove(), 300);
+        });
+
+        e.stopPropagation(); // Prevent event bubbling
+        });
+    });
+
+    // Multiple images flash on card click — only for cards WITH multiple images
+    document.querySelectorAll('.card').forEach(card => {
+        card.addEventListener('click', (e) => {
+        if (!card.hasAttribute('data-images')) {
+            // Only run for cards with multiple images
+            return;
+        }
+        e.stopPropagation(); // Prevent triggering other click handlers
+        
+        const imageUrls = card.getAttribute('data-images').split(',');
+
+        const modal = document.createElement('div');
+        modal.classList.add('fullscreen-flash');
+
+        imageUrls.forEach(url => {
+            const img = document.createElement('img');
+            img.src = url.trim();
+            modal.appendChild(img);
+        });
+
+        modal.addEventListener('click', () => {
+            modal.classList.remove('show');
+            modal.classList.add('hide');
+            setTimeout(() => modal.remove(), 300);
+        });
+
+        document.body.appendChild(modal);
+        requestAnimationFrame(() => modal.classList.add('show'));
+        });
+    });
+    </script>
+
+    <script>
+        function createMediaElement(url) {
+        const videoExtensions = ['mp4', 'webm', 'ogg'];
+        const extension = url.split('.').pop().toLowerCase();
+
+        if (videoExtensions.includes(extension)) {
+            const video = document.createElement('video');
+            video.src = url;
+            video.autoplay = true;
+            video.controls = true;
+            video.loop = true;
+            video.style.maxWidth = '90vw';
+            video.style.maxHeight = '90vh';
+            video.style.borderRadius = '12px';
+            video.style.boxShadow = '0 0 20px 6px rgba(0, 150, 255, 0.7)';
+            return video;
+        } else {
+            const img = document.createElement('img');
+            img.src = url;
+            img.style.maxWidth = '90vw';
+            img.style.maxHeight = '90vh';
+            img.style.borderRadius = '12px';
+            img.style.boxShadow = '0 0 20px 6px rgba(0, 150, 255, 0.7)';
+            return img;
+        }
+        }
+
+        document.querySelectorAll('.card video').forEach(video => {
+            video.addEventListener('click', (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+
+                const fullscreen = document.createElement('div');
+                fullscreen.classList.add('fullscreen-flash');
+
+                const clone = video.cloneNode(true);
+                clone.controls = true;
+                clone.autoplay = true;
+                clone.style.maxWidth = '90vw';
+                clone.style.maxHeight = '90vh';
+                clone.style.borderRadius = '12px';
+
+                fullscreen.appendChild(clone);
+
+                fullscreen.addEventListener('click', () => {
+                    fullscreen.classList.remove('show');
+                    fullscreen.classList.add('hide');
+                    setTimeout(() => fullscreen.remove(), 300);
+                });
+
+                document.body.appendChild(fullscreen);
+                requestAnimationFrame(() => fullscreen.classList.add('show'));
+            });
+        });
+    </script>
+
+</body>
+</html>
